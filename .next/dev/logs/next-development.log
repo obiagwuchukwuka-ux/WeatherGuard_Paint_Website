@@ -1,0 +1,57 @@
+{"timestamp":"00:00:19.388","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:22.457","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:00:44.596","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:06:31.286","source":"Server","level":"LOG","message":"✓ Compiled in 726ms"}
+{"timestamp":"00:06:34.822","source":"Server","level":"LOG","message":"✓ Compiled in 166ms"}
+{"timestamp":"00:06:42.616","source":"Server","level":"LOG","message":"✓ Compiled in 217ms"}
+{"timestamp":"00:06:45.986","source":"Server","level":"LOG","message":"✓ Compiled in 156ms"}
+{"timestamp":"00:06:56.131","source":"Server","level":"LOG","message":"✓ Compiled in 128ms"}
+{"timestamp":"00:07:00.454","source":"Server","level":"LOG","message":"✓ Compiled in 145ms"}
+{"timestamp":"00:07:09.975","source":"Server","level":"LOG","message":"✓ Compiled in 128ms"}
+{"timestamp":"00:07:33.647","source":"Server","level":"LOG","message":"✓ Compiled in 119ms"}
+{"timestamp":"00:07:35.993","source":"Server","level":"LOG","message":"✓ Compiled in 138ms"}
+{"timestamp":"00:07:47.075","source":"Server","level":"LOG","message":"✓ Compiled in 118ms"}
+{"timestamp":"00:08:01.205","source":"Browser","level":"ERROR","message":"Encountered two children with the same key, `Texcot`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. \n    at Set.forEach (<anonymous>) (<anonymous>)"}
+{"timestamp":"00:08:01.212","source":"Server","level":"ERROR","message":"[browser] \"Encountered two children with the same key, `Texcot`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.\" \"\\n    at Set.forEach (<anonymous>)\" \"(<anonymous>)\""}
+{"timestamp":"00:08:01.223","source":"Browser","level":"ERROR","message":"Encountered two children with the same key, `Texcot`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. "}
+{"timestamp":"00:08:01.224","source":"Server","level":"ERROR","message":"[browser] \"Encountered two children with the same key, `Texcot`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.\" \"\""}
+{"timestamp":"00:11:48.066","source":"Server","level":"LOG","message":"✓ Compiled in 856ms"}
+{"timestamp":"00:12:07.284","source":"Server","level":"WARN","message":"⚠ Fast Refresh had to perform a full reload due to a runtime error."}
+{"timestamp":"00:12:07.317","source":"Server","level":"LOG","message":"✓ Compiled in 245ms"}
+{"timestamp":"00:12:08.594","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:13:44.640","source":"Server","level":"LOG","message":"✓ Compiled in 187ms"}
+{"timestamp":"00:13:49.810","source":"Server","level":"LOG","message":"✓ Compiled in 374ms"}
+{"timestamp":"00:13:51.572","source":"Server","level":"LOG","message":"✓ Compiled in 119ms"}
+{"timestamp":"00:13:53.687","source":"Server","level":"LOG","message":"✓ Compiled in 158ms"}
+{"timestamp":"00:14:00.031","source":"Server","level":"LOG","message":"✓ Compiled in 299ms"}
+{"timestamp":"00:14:03.824","source":"Server","level":"LOG","message":"✓ Compiled in 143ms"}
+{"timestamp":"00:14:08.686","source":"Server","level":"LOG","message":"✓ Compiled in 134ms"}
+{"timestamp":"00:14:59.282","source":"Server","level":"LOG","message":"✓ Compiled in 198ms"}
+{"timestamp":"00:15:01.246","source":"Server","level":"LOG","message":"✓ Compiled in 131ms"}
+{"timestamp":"00:15:06.662","source":"Server","level":"LOG","message":"✓ Compiled in 164ms"}
+{"timestamp":"00:15:09.894","source":"Server","level":"LOG","message":"✓ Compiled in 127ms"}
+{"timestamp":"00:15:13.247","source":"Server","level":"LOG","message":"✓ Compiled in 231ms"}
+{"timestamp":"00:15:15.299","source":"Server","level":"WARN","message":"⚠ Fast Refresh had to perform a full reload due to a runtime error."}
+{"timestamp":"00:15:16.027","source":"Server","level":"LOG","message":"✓ Compiled in 213ms"}
+{"timestamp":"00:15:16.576","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:16:11.978","source":"Server","level":"LOG","message":"✓ Compiled in 137ms"}
+{"timestamp":"00:16:14.361","source":"Server","level":"LOG","message":"✓ Compiled in 294ms"}
+{"timestamp":"00:16:16.213","source":"Server","level":"LOG","message":"✓ Compiled in 115ms"}
+{"timestamp":"00:16:20.845","source":"Server","level":"LOG","message":"✓ Compiled in 120ms"}
+{"timestamp":"00:17:00.585","source":"Server","level":"LOG","message":"✓ Compiled in 129ms"}
+{"timestamp":"00:17:01.777","source":"Server","level":"LOG","message":"✓ Compiled in 174ms"}
+{"timestamp":"00:21:25.040","source":"Server","level":"LOG","message":"✓ Compiled in 2.4s"}
+{"timestamp":"00:21:42.162","source":"Server","level":"LOG","message":"✓ Compiled in 912ms"}
+{"timestamp":"00:22:12.664","source":"Server","level":"LOG","message":"✓ Compiled in 1674ms"}
+{"timestamp":"00:22:21.218","source":"Browser","level":"ERROR","message":"./src/app/globals.css\nError: Error evaluating Node.js code\nCssSyntaxError: tailwindcss: C:\\Users\\hp\\Documents\\Qurate March2026\\WeatherGuard\\weatherguard-website\\src\\app\\globals.css:1:1: Cannot apply unknown utility class `border-border`\n    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]\n    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:166:32)]\n    [at Object.Once (C:\\Users\\hp\\Documents\\Qurate March2026\\WeatherGuard\\weatherguard-website\\node_modules\\@tailwindcss\\postcss\\dist\\index.js:10:7013)]\n    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:299:11)]\n    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]\n    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]\n\nImport trace:\n  Client Component Browser:\n    ./src/app/globals.css [Client Component Browser]\n    ./src/app/layout.tsx [Server Component] "}
+{"timestamp":"00:22:21.222","source":"Server","level":"ERROR","message":"[browser] \"./src/app/globals.css\\nError: Error evaluating Node.js code\\nCssSyntaxError: tailwindcss: C:\\\\Users\\\\hp\\\\Documents\\\\Qurate March2026\\\\WeatherGuard\\\\weatherguard-website\\\\src\\\\app\\\\globals.css:1:1: Cannot apply unknown utility class `border-border`\\n    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]\\n    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:166:32)]\\n    [at Object.Once (C:\\\\Users\\\\hp\\\\Documents\\\\Qurate March2026\\\\WeatherGuard\\\\weatherguard-website\\\\node_modules\\\\@tailwindcss\\\\postcss\\\\dist\\\\index.js:10:7013)]\\n    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:299:11)]\\n    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]\\n    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]\\n\\nImport trace:\\n  Client Component Browser:\\n    ./src/app/globals.css [Client Component Browser]\\n    ./src/app/layout.tsx [Server Component]\" \"\""}
+{"timestamp":"00:22:21.223","source":"Browser","level":"ERROR","message":"./src/app/globals.css\nError: Error evaluating Node.js code\nCssSyntaxError: tailwindcss: C:\\Users\\hp\\Documents\\Qurate March2026\\WeatherGuard\\weatherguard-website\\src\\app\\globals.css:1:1: Cannot apply unknown utility class `bg-background`\n    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]\n    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:166:32)]\n    [at Object.Once (C:\\Users\\hp\\Documents\\Qurate March2026\\WeatherGuard\\weatherguard-website\\node_modules\\@tailwindcss\\postcss\\dist\\index.js:10:7013)]\n    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:299:11)]\n    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]\n    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]\n\nImport trace:\n  Client Component Browser:\n    ./src/app/globals.css [Client Component Browser]\n    ./src/app/layout.tsx [Server Component] "}
+{"timestamp":"00:22:21.224","source":"Server","level":"ERROR","message":"[browser] \"./src/app/globals.css\\nError: Error evaluating Node.js code\\nCssSyntaxError: tailwindcss: C:\\\\Users\\\\hp\\\\Documents\\\\Qurate March2026\\\\WeatherGuard\\\\weatherguard-website\\\\src\\\\app\\\\globals.css:1:1: Cannot apply unknown utility class `bg-background`\\n    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]\\n    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:166:32)]\\n    [at Object.Once (C:\\\\Users\\\\hp\\\\Documents\\\\Qurate March2026\\\\WeatherGuard\\\\weatherguard-website\\\\node_modules\\\\@tailwindcss\\\\postcss\\\\dist\\\\index.js:10:7013)]\\n    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:299:11)]\\n    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]\\n    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]\\n\\nImport trace:\\n  Client Component Browser:\\n    ./src/app/globals.css [Client Component Browser]\\n    ./src/app/layout.tsx [Server Component]\" \"\""}
+{"timestamp":"00:25:10.536","source":"Server","level":"LOG","message":"✓ Compiled in 613ms"}
+{"timestamp":"00:25:16.723","source":"Server","level":"LOG","message":"✓ Compiled in 221ms"}
+{"timestamp":"00:25:19.494","source":"Server","level":"LOG","message":"✓ Compiled in 328ms"}
+{"timestamp":"00:26:47.837","source":"Server","level":"LOG","message":"✓ Compiled in 172ms"}
+{"timestamp":"00:35:40.854","source":"Server","level":"LOG","message":"✓ Compiled in 681ms"}
+{"timestamp":"00:36:45.488","source":"Server","level":"LOG","message":"✓ Compiled in 323ms"}
+{"timestamp":"00:38:16.715","source":"Server","level":"LOG","message":"✓ Compiled in 151ms"}
+{"timestamp":"00:38:19.452","source":"Server","level":"LOG","message":"✓ Compiled in 206ms"}

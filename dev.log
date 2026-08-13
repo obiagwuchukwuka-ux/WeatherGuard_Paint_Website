@@ -1,0 +1,144 @@
+▲ Next.js 16.3.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.175:3000
+✓ Ready in 8.0s
+✓ Running next.config.ts took 567ms
+
+○ Compiling / ...
+ GET / 200 in 21.9s (next.js: 21.2s, application-code: 686ms)
+✓ Compiled in 726ms
+ GET / 200 in 197ms (next.js: 49ms, application-code: 148ms)
+✓ Compiled in 166ms
+ GET / 200 in 85ms (next.js: 29ms, application-code: 56ms)
+✓ Compiled in 217ms
+ GET / 200 in 93ms (next.js: 29ms, application-code: 64ms)
+✓ Compiled in 156ms
+ GET / 200 in 87ms (next.js: 26ms, application-code: 62ms)
+✓ Compiled in 128ms
+ GET / 200 in 85ms (next.js: 33ms, application-code: 52ms)
+✓ Compiled in 145ms
+ GET / 200 in 123ms (next.js: 25ms, application-code: 98ms)
+✓ Compiled in 128ms
+ GET / 200 in 87ms (next.js: 26ms, application-code: 61ms)
+✓ Compiled in 119ms
+ GET / 200 in 77ms (next.js: 25ms, application-code: 52ms)
+✓ Compiled in 138ms
+ GET / 200 in 92ms (next.js: 30ms, application-code: 63ms)
+✓ Compiled in 118ms
+ GET / 200 in 114ms (next.js: 23ms, application-code: 91ms)
+[browser] Encountered two children with the same key, `Texcot`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 
+    at Set.forEach (<anonymous>) (<anonymous>)
+[browser] Encountered two children with the same key, `Texcot`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 
+✓ Compiled in 856ms
+ GET / 200 in 117ms (next.js: 32ms, application-code: 85ms)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 245ms
+ GET / 200 in 466ms (next.js: 39ms, application-code: 427ms)
+✓ Compiled in 187ms
+ GET / 200 in 78ms (next.js: 27ms, application-code: 51ms)
+✓ Compiled in 374ms
+ GET / 200 in 97ms (next.js: 24ms, application-code: 73ms)
+✓ Compiled in 119ms
+ GET / 200 in 80ms (next.js: 26ms, application-code: 54ms)
+✓ Compiled in 158ms
+ GET / 200 in 84ms (next.js: 29ms, application-code: 55ms)
+✓ Compiled in 299ms
+ GET / 200 in 140ms (next.js: 26ms, application-code: 114ms)
+✓ Compiled in 143ms
+ GET / 200 in 101ms (next.js: 25ms, application-code: 76ms)
+✓ Compiled in 134ms
+ GET / 200 in 74ms (next.js: 23ms, application-code: 52ms)
+✓ Compiled in 198ms
+ GET / 200 in 92ms (next.js: 36ms, application-code: 56ms)
+✓ Compiled in 131ms
+ GET / 200 in 74ms (next.js: 24ms, application-code: 51ms)
+✓ Compiled in 164ms
+ GET / 200 in 144ms (next.js: 27ms, application-code: 117ms)
+✓ Compiled in 127ms
+ GET / 200 in 84ms (next.js: 24ms, application-code: 60ms)
+✓ Compiled in 231ms
+ GET / 200 in 86ms (next.js: 33ms, application-code: 53ms)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 213ms
+ GET / 200 in 728ms (next.js: 26ms, application-code: 702ms)
+✓ Compiled in 137ms
+ GET / 200 in 87ms (next.js: 28ms, application-code: 59ms)
+✓ Compiled in 294ms
+ GET / 200 in 82ms (next.js: 30ms, application-code: 52ms)
+✓ Compiled in 115ms
+ GET / 200 in 77ms (next.js: 25ms, application-code: 52ms)
+✓ Compiled in 120ms
+ GET / 200 in 75ms (next.js: 23ms, application-code: 52ms)
+✓ Compiled in 129ms
+ GET / 200 in 68ms (next.js: 26ms, application-code: 42ms)
+✓ Compiled in 174ms
+ GET / 200 in 76ms (next.js: 26ms, application-code: 49ms)
+✓ Compiled in 2.4s
+Error: Cannot apply unknown utility class `border-border`
+    [2m[at onInvalidCandidate (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\tailwindcss\dist\lib.js:21:1879)][0m
+    [2m[at Oe (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\tailwindcss\dist\lib.js:16:39796)][0m
+    [2m[at C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\tailwindcss\dist\lib.js:21:711][0m
+    [2m[at ai (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\tailwindcss\dist\lib.js:5:1775)][0m
+    [2m[at O (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\tailwindcss\dist\lib.js:5:1377)][0m
+    [2m[at Pe (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\tailwindcss\dist\lib.js:21:172)][0m
+    [2m[at On (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\tailwindcss\dist\lib.js:38:294)][0m
+    [2m[at async _n (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\tailwindcss\dist\lib.js:38:631)][0m
+    [2m[at async an (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\@tailwindcss\node\dist\index.js:10:3415)][0m
+    [2m[at async E (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\@tailwindcss\postcss\dist\index.js:10:3996)][0m
+✓ Compiled in 912ms
+Error: Cannot apply unknown utility class `bg-background`
+    [2m[at onInvalidCandidate (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\tailwindcss\dist\lib.js:21:1879)][0m
+    [2m[at Oe (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\tailwindcss\dist\lib.js:16:39796)][0m
+    [2m[at C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\tailwindcss\dist\lib.js:21:711][0m
+    [2m[at ai (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\tailwindcss\dist\lib.js:5:1775)][0m
+    [2m[at O (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\tailwindcss\dist\lib.js:5:1377)][0m
+    [2m[at Pe (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\tailwindcss\dist\lib.js:21:172)][0m
+    [2m[at On (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\tailwindcss\dist\lib.js:38:294)][0m
+    [2m[at async _n (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\tailwindcss\dist\lib.js:38:631)][0m
+    [2m[at async an (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\@tailwindcss\node\dist\index.js:10:3415)][0m
+    [2m[at async E (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\@tailwindcss\postcss\dist\index.js:10:3996)][0m
+✓ Compiled in 1674ms
+[browser] ./src/app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\src\app\globals.css:1:1: Cannot apply unknown utility class `border-border`
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\@tailwindcss\postcss\dist\index.js:10:7013)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component] 
+[browser] ./src/app/globals.css
+Error: Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\src\app\globals.css:1:1: Cannot apply unknown utility class `bg-background`
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:166:32)]
+    [at Object.Once (C:\Users\hp\Documents\Qurate March2026\WeatherGuard\weatherguard-website\node_modules\@tailwindcss\postcss\dist\index.js:10:7013)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:299:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts?config=[project]/postcss.config.mjs:70:34)]
+    [at async run (turbopack:///[turbopack-node]/child_process/evaluate.ts:89:23)]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component] 
+✓ Compiled in 613ms
+ GET / 200 in 921ms (next.js: 395ms, application-code: 526ms)
+✓ Compiled in 221ms
+ GET / 200 in 92ms (next.js: 40ms, application-code: 52ms)
+✓ Compiled in 328ms
+ GET / 200 in 439ms (next.js: 223ms, application-code: 216ms)
+✓ Compiled in 172ms
+ GET / 200 in 143ms (next.js: 41ms, application-code: 102ms)
+✓ Compiled in 681ms
+ GET / 200 in 941ms (next.js: 447ms, application-code: 493ms)
+✓ Compiled in 323ms
+ GET / 200 in 160ms (next.js: 40ms, application-code: 121ms)
+✓ Compiled in 151ms
+ GET / 200 in 124ms (next.js: 36ms, application-code: 88ms)
+✓ Compiled in 206ms
+ GET / 200 in 78ms (next.js: 26ms, application-code: 51ms)
